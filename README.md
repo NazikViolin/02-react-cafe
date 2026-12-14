@@ -1,6 +1,6 @@
-# React Cafe
+# Sip Happens Café
 
-A small React app where visitors can leave feedback about the cafe.
+A small React app where visitors rate the service of a cafe.
 
 ## Live demo
 https://02-react-cafe-silk-rho.vercel.app
