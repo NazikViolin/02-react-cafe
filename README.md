@@ -12,7 +12,7 @@ https://02-react-cafe-silk-rho.vercel.app
 - Reset button
 
 ## Technologies
-React, JavaScript, CSS, Vite
+React, TypeScript, CSS, Vite
 
 ## Run locally
 1. Clone the repository
